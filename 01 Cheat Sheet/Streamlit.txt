@@ -1,0 +1,85 @@
+¡Perfecto! Vamos paso a paso para crear un repositorio en GitHub y subir tu app de Streamlit para publicarla en la web.
+
+---
+
+### ✅ **Cómo crear un repositorio GitHub y subir tu app**
+
+#### 🧱 **1. Crea el repositorio en GitHub**
+
+1. Ve a [https://github.com/new](https://github.com/new)
+2. Rellena:
+
+   * **Repository name:** `calculadora-pendiente`
+   * **Description:** `App Streamlit para calcular ángulo a partir de una pendiente`
+   * Marca **Public**
+   * Marca **Add a README file**
+3. Haz clic en **Create repository**
+
+---
+
+#### 🧠 **2. Prepara tu código en tu ordenador**
+
+1. Crea una carpeta local:
+
+   ```bash
+   mkdir calculadora-pendiente
+   cd calculadora-pendiente
+   ```
+
+2. Crea estos archivos:
+
+* **`streamlit_app.py`** (el código que te pasé)
+* **`requirements.txt`** (indica las librerías que necesita tu app):
+
+  ```txt
+  streamlit
+  matplotlib
+  ```
+
+---
+
+#### 💻 **3. Sube tu código a GitHub (desde terminal)**
+
+> Asegúrate de tener Git instalado y estar logueado en GitHub. Usa [GitHub Desktop](https://desktop.github.com) si prefieres GUI.
+
+```bash
+git init
+git add .
+git commit -m "Primera versión de la calculadora de pendiente"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/calculadora-pendiente.git
+git push -u origin main
+```
+
+Reemplaza `TU_USUARIO` por tu usuario real.
+
+---
+
+#### 🚀 **4. Publica en Streamlit Cloud**
+
+1. Ve a [https://streamlit.io/cloud](https://streamlit.io/cloud)
+2. Haz clic en **"New app"**
+3. Elige el repo `calculadora-pendiente`, y selecciona el archivo `streamlit_app.py`
+4. Espera unos segundos: ¡Tu app estará online!
+
+---
+
+#### 🌍 **5. Incrusta en WordPress**
+
+Copia la URL de tu app y pégala en tu web así:
+
+```html
+<iframe src="https://tu-app.streamlit.app" width="100%" height="650" frameborder="0"></iframe>
+```
+
+---
+
+¿Quieres que te cree un repo base con todos los archivos listos para que solo subas y publiques?
+
+**a.** Generar repo ZIP con archivos `streamlit_app.py`, `requirements.txt` y `README.md`
+**b.** Explicarte cómo hacerlo directamente desde GitHub web (sin consola)
+
+incrustalo en la web
+
+<iframe src="https://tuapp.streamlit.app" width="100%" height="650" frameborder="0"></iframe>
+

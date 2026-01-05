@@ -1,0 +1,56 @@
+Buena pregunta. Vamos a aclararlo:
+
+La razón por la que escribes:
+
+```python
+peso = calcular_peso_micropilote(diametro, longitud, material)
+```
+
+en vez de:
+
+```python
+peso_propio = calcular_peso_micropilote(diametro, longitud, material)
+```
+
+depende simplemente de **cómo nombras tu variable al recibir el valor que devuelve la función**.
+
+La función:
+
+```python
+def calcular_peso_micropilote(diametro: float, longitud: float, material: str) -> float:
+    # ... cálculos aquí
+    return peso_propio
+```
+
+devuelve un valor (el peso propio) que luego tú puedes almacenar en cualquier variable del programa principal. No tienes que usar el mismo nombre (`peso_propio`) que usaste dentro de la función.
+
+Por ejemplo:
+
+```python
+# dentro de la función
+peso_propio = ...  # variable interna a la función
+return peso_propio
+```
+
+Y afuera puedes hacer:
+
+```python
+peso_total = calcular_peso_micropilote(0.3, 10, 'acero')  # lo almacenas en 'peso_total'
+```
+
+O:
+
+```python
+p = calcular_peso_micropilote(0.3, 10, 'acero')  # lo almacenas en 'p'
+```
+
+O:
+
+```python
+peso = calcular_peso_micropilote(0.3, 10, 'acero')  # lo almacenas en 'peso'
+```
+
+---
+
+**Resumen:**
+El nombre `peso_propio` es **una variable interna** de la función. Al llamar a la función, tú decides en qué **variable externa** quieres guardar el resultado. No hay obligación de que se llame igual.
